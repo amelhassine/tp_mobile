@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">TP3 Interface Android</string>
+    <string name="android_icon_desc">Icône Android</string>
+    <string name="titre_informations">Informations</string>
+    <string name="title">Informations</string>
+    <string name="filiere">Filière : Sciences Informatiques</string>
+    <string name="matiere">Matière : Développement Mobile</string>
+    <string name="annee">Année universitaire : 2024 - 2025</string>
+</resources>
